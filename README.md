@@ -43,7 +43,6 @@ the_odin_project/
 │
 ├── assignments/    # Course assignments
 ├── exercises/      # Practice exercises
-├── playground/     # Experiments and practice
 └── projects/       # Main projects
     ├── etch-a-sketch/
     ├── landing_page/
