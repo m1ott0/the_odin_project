@@ -35,6 +35,7 @@
 | [**Rock Paper Scissors**](projects/rock-paper-scissors/) | An interactive JavaScript game. | [View](https://m1ott0.github.io/the_odin_project/projects/rock-paper-scissors/) |
 | [**Etch-a-Sketch**](projects/etch-a-sketch/) | A customizable interactive drawing grid. | [View](https://m1ott0.github.io/the_odin_project/projects/etch-a-sketch/) |
 | [**Calculator**](projects/calculator/) | A functional and precise browser calculator. | [View](https://m1ott0.github.io/the_odin_project/projects/calculator/) |
+| [**Sing-up-Form**](projects/sing-up-form/) | ⌛ In Progress ⌛ | [View](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/) |
 
 ## Repository Structure
 
@@ -49,7 +50,8 @@ the_odin_project/
     ├── odin_recipes/
     ├── rock-paper-scissors/
     ├── etch-a-sketch/
-    └── calculator/
+    ├── calculator/
+    └── sing-up-form/
     
 ```
 
