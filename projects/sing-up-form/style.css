@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "PT Sans", sans-serif;
+}
+:root{
+  --main-color: #f85998;
+  --secondary-color: black;
+  --third-color: #d1d1d1;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+}
+.sections{
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+.left-section{
+  display: flex;
+  flex-direction: column;
+  padding-top: 170px;
+  height: 100%;
+  width: 800px;
+  background-image: url(assets/images/peerless-background.avif);
+  background-size: cover;
+  background-position: center center;
+}
+.peerless-brand{
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.35);
+  padding: 10px 40px;
+  width: 100%;
+  height: 230px;
+}
+.peerless-logo{
+  height: 170px;
+  margin-top: 25px;
+  margin-left: 10px;
+}
+.peerless-name{
+  height: 240px;
+  margin-top: 10px;
+}
+.img-credits{
+display: flex;
+gap: 4px;
+justify-content: center;
+margin-top: auto;
+width: 100%;
+color: var(--third-color);
+opacity: 50%;
+}
+.right-section{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(249, 249, 249);
+}
+.text{
+  margin-top: 80px;
+  padding: 0px 30px;
+}
+.intro-text{
+  font-size: 2.1rem;
+}
+.catchy-text{
+  font-family: "Finger Paint", sans-serif;
+  font-weight: bold;
+  text-shadow: 2px 2px 1px black;
+  color: var(--main-color);
+  font-size: 3.6rem;
+  margin-top: 40px;
+  margin-bottom: 65px;
+}
+form{
+  display: flex;
+  flex-direction: column;
+}
+fieldset{
+  border: 0px;
+  background-color: white;
+  box-shadow: 0px -3px 10px -10px rgba(98, 97, 97, 0.495), 0px 8px 10px -10px rgba(98, 97, 97, 0.495);
+  padding-bottom: 15px;
+}
+.legend{
+  font-size: 1.6rem;
+  margin: 20px 0px 0px 20px;
+}
+.form{
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px
+}
+.group1,
+.group2{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.form div{
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  
+}
+label[for="#"]{
+  font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"]{
+  width: 400px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid var(--third-color);
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="password"]:focus{
+  outline: none;
+  border: 1px solid var(--main-color);
+}
+input[type="text"]:user-valid,
+input[type="email"]:user-valid,
+input[type="tel"]:user-valid,
+input[type="password"]:user-valid{
+  border-color: rgba(0, 170, 0, 0.866);
+}
+input[type="text"]:user-invalid,
+input[type="email"]:user-invalid,
+input[type="tel"]:user-invalid,
+input[type="password"]:user-invalid{
+  border-color: rgba(170, 0, 0, 0.866);
+}
+.form-checkbox{
+  margin: 20px 0px 10px 30px;
+  display: flex;
+  gap: 10px;
+}
+input[type="checkbox"]{
+  accent-color: var(--main-color);
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  transition: 0.1s;
+}
+input[type="checkbox"]:active{
+  accent-color: var(--main-color);
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+button{
+  border: 1px solid var(--main-color);
+  background-color: var(--main-color);
+  color: white;
+  font-size: 19px;
+  font-weight: 600;
+  padding: 12px;
+  width: 300px;
+  border-radius: 6px;
+  margin: 15px 0px 0px 30px;
+  transition:
+  background-color 0s,
+  opacity 0.1s;
+}
+button:hover{
+  opacity: 1;
+  border-color: #d1437c;
+  background-color: #d1437c;
+  cursor:pointer
+}
+button:active{
+  opacity: 0.7;
+  border-color: var(--main-color);
+  background-color: var(--main-color);
+}
+.question{
+  font-size: 19px;
+  margin: 20px 0px 5px 30px;
+}
+a[id="form-login"]{
+  text-decoration: none;
+  color: var(--main-color);
+  opacity: 80%;
+  font-weight: bold;
+  transition: 
+  color 0.5s ease,
+  text-decoration 0.2s ease,
+  opacity 0.5 ease;
+
+}
+a[id="form-login"]:hover{
+  text-decoration: underline;
+  color: var(--main-color);
+  opacity: 100%;
+}
+a[id="img-links"]{
+  text-decoration: none;
+  color: var(--third-color);
+  opacity: 80%;
+  transition: 0.2s;
+}
+a[id="img-links"]:hover{
+  text-decoration: underline;
+  opacity: 100%;
+  color: var(--third-color);
+}
+.footer{
+  margin-top: auto;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+.credits,
+.profile{
+  color: gray;
+}
+img[src$="github.png"]{
+  margin-left: 5px;
+  width: 20px;
+  height: 20px;
+  opacity: 50%;
+  transition: 0.5s ease;
+}
+img[src$="github.png"]:hover{
+  opacity: 100%;
+}
+a[href$="m1ott0"]{
+  text-decoration: none;
+  color: gray;
+  transition: 
+  color 0.5s ease,
+  text-decoration 0.2s ease;
+}
+a[href$="m1ott0"]:hover{
+  text-decoration: underline;
+  color: var(--main-color);
+}
