@@ -4,6 +4,13 @@
 }
 
 .container {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  grid-template-areas: "header header"
+  "sidebar nav"
+  "sidebar article"
+  "footer footer";
+  gap: 4px;
   text-align: center;
 }
 
@@ -16,7 +23,21 @@
 }
 
 .header {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  align-items: center;
+  grid-area: header;
   background-color: #393f4d;
+}
+
+.menu {
+grid-column: 2 ;
+justify-self: end;
+}
+
+.logo {
+  grid-column:  1; 
+  justify-self: start;
 }
 
 .nav ul,
@@ -25,11 +46,24 @@
   list-style-type: none;
 }
 
+.menu ul {
+  column-gap: 150px;
+  display: grid;
+  grid-template: 1fr / repeat(4, 1fr);
+}
+
 .sidebar {
+  display: grid;
+  gap: 50px;
+  grid-template: 1fr 1fr 1fr 1fr / 1fr;
+  grid-area: sidebar;
   background-color: #C50208;
 }
 
 .sidebar .photo {
+  display: grid;
+  align-items: center;
+  justify-items: center;
   background-color: white;
   color: black;
   font-size: 12px;
@@ -37,8 +71,10 @@
   border-radius: 10px;
 }
 
-
 .sidebar .side-content {
+  display: grid;
+  align-items: center;
+  justify-items: center;
   background-color: white;
   color: black;
   font-size: 16px;
@@ -46,7 +82,18 @@
 }
 
 .nav {
+  display: grid;
+  grid-template: 1fr / 1fr ;
+  align-items: center;
+  justify-items: center;
+  grid-area: nav;
   background-color: #C50208;
+}
+
+.nav ul {
+  display: grid;
+  column-gap: 350px;
+  grid-template: 1fr / 1fr 1fr 1fr;
 }
 
 .nav ul li {
@@ -54,6 +101,10 @@
 }
 
 .article {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  grid-area: article;
   background-color: #bccbde;
 }
 
@@ -65,6 +116,7 @@
 }
 
 .article .card {
+  height: 200px;
   background-color: #FFFFFF;
   color: black;
   text-align: center;
@@ -82,6 +134,10 @@
 }
 
 .footer {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  grid-area: footer;
   background-color: #393f4d;
 }
 
