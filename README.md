@@ -36,6 +36,7 @@
 | [**Etch-a-Sketch**](projects/etch-a-sketch/) | A customizable interactive drawing grid. | [View](https://m1ott0.github.io/the_odin_project/projects/etch-a-sketch/) |
 | [**Calculator**](projects/calculator/) | A functional and precise browser calculator. | [View](https://m1ott0.github.io/the_odin_project/projects/calculator/) |
 | [**Sing-up-Form**](projects/sing-up-form/) | A interactive and functional sing-up page designed by me. | [View](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/) |
+| [**Admin-Dashboard**](projects/admin-dashboard/) | ⏳ In Progress ⏳ | [View](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/) |
 
 ## Repository Structure
 
@@ -51,7 +52,8 @@ the_odin_project/
     ├── rock-paper-scissors/
     ├── etch-a-sketch/
     ├── calculator/
-    └── sing-up-form/
+    ├── sing-up-form/
+    └── admin-dashboard/
     
 ```
 
