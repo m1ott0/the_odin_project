@@ -11,25 +11,38 @@
     <div class="container">
       <div class="header">
         <div class="header-upper">
-          <div class="navbar">
-            <!-- TODO: after reaching both "miotto" img style, remove svg style and write it on CSS instead -->
-            <img src="./assets/icons/search.svg" alt="search icon" />
-            <input type="text" placeholder="Search" />
+          <div class="search">
+            <label for="search">
+              <img src="./assets/icons/search.svg" alt="search icon" />
+            </label>
+            <input
+              type="text"
+              placeholder="Search..."
+              id="search"
+              alt="search bar"
+              maxlength="120"
+            />
           </div>
           <div class="user">
-            <img src="./assets/images/miotto.svg" />
-            <div>^</div>
+            <img src="./assets/images/miotto.png" alt="profile picture" />
+            <img src="./assets/icons/arrow.svg" alt="arrow" />
           </div>
           <div class="actions">
-            <img src="./assets/icons/notifications.svg" />
-            <div class="indicator"></div>
-            <img src="./assets/icons/menu.svg" />
+            <div class="notifications">
+              <img
+                src="./assets/icons/notifications.svg"
+                title="9+ notifications"
+                alt="notifications"
+              />
+              <div class="indicator"></div>
+            </div>
+            <img src="./assets/icons/menu.svg" alt="menu" />
           </div>
         </div>
-        <div class="header-down">
+        <div class="header-lower">
           <div class="welcome">
-            <img src="./assets/images/miotto.svg" />
-            <div>
+            <img src="./assets/images/miotto.png" alt="profile picture" />
+            <div class="greetings">
               <span class="introduction">welcome, </span><br /><span
                 class="information"
                 >Miotto (@m1ott0)</span
