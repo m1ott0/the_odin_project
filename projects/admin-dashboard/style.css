@@ -243,10 +243,10 @@ button:active {
 
 .dashboard {
   font-weight: 500;
-  padding: 30px 19px;
+  padding: 40px 15px;
   font-size: 2.8em;
   color: var(--font-color1);
-  margin-bottom: 20px;
+  margin-bottom: 10px;
 }
 
 .dashboard > img {
