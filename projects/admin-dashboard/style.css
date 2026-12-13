@@ -320,6 +320,7 @@ hr {
   font-size: 2.2em;
   color: var(--font-color1);
   margin-bottom: 20px;
+  font-weight: 500;
 }
 
 .project-cards {
@@ -394,6 +395,7 @@ hr {
 }
 
 .money > .bank-cards > .title {
+  font-weight: 500;
   font-size: 1.7em;
   margin-bottom: 25px;
   margin-right: auto;
@@ -405,7 +407,7 @@ hr {
   background-color: var(--accent-color);
   border-radius: 20px;
   padding: 15px;
-  width: 85%;
+  width: 86%;
   margin-bottom: 20px;
   box-shadow: 1px 2px 4px black;
 }
