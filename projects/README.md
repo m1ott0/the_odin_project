@@ -14,6 +14,7 @@ Each project has its own directory containing its source code and documentation.
 | [Etch-A-Sketch](./etch-a-sketch/) | Interactive drawing grid. | HTML, CSS, JavaScript |
 | [Calculator](./calculator/) | A functional browser calculator. | HTML, CSS, JavaScript |
 | [Sing-Up-Form](./sing-up-form/) | A interactive sing-up page designed by me. | HTML, CSS |
+| [Admin-Dashboard](./admin-dashboard/) | A animated and interactive admin dashboard. | HTML, CSS |
 
 ## Live Demos
 
@@ -23,3 +24,4 @@ Each project has its own directory containing its source code and documentation.
 - [Etch-A-Sketch](https://m1ott0.github.io/the_odin_project/projects/etch-a-sketch/)
 - [Calculator](https://m1ott0.github.io/the_odin_project/projects/calculator/)
 - [Sing-Up-Form](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/)
+- [Admin-Dashboard](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/)

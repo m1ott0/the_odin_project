@@ -243,7 +243,7 @@ button:active {
 
 .dashboard {
   font-weight: 500;
-  padding: 20px;
+  padding: 30px 19px;
   font-size: 2.8em;
   color: var(--font-color1);
   margin-bottom: 20px;
@@ -394,7 +394,7 @@ hr {
 
 .money > .bank-cards > .title {
   font-size: 1.7em;
-  margin-bottom: 30px;
+  margin-bottom: 25px;
   margin-right: auto;
   margin-left: 20px;
   justify-self: center;
