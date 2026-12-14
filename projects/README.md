@@ -1,10 +1,10 @@
-# Projects
+# 🚀 Projects
 
-This directory contains the projects I build throughout The Odin Project curriculum.
+This directory contains the projects I build throughout **The Odin Project** curriculum.
 
 Each project has its own directory containing its source code and documentation.
 
-## Projects
+## 📂 Projects
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -16,7 +16,7 @@ Each project has its own directory containing its source code and documentation.
 | [Sign up Form](./sing-up-form/) | Interactive sign-up page with custom styling. | HTML, CSS |
 | [Admin Dashboard](./admin-dashboard/) | Animated, interactive admin dashboard. | HTML, CSS |
 
-## Live Demos
+## 🌐 Live Demos
 
 - [Odin Recipes](https://m1ott0.github.io/the_odin_project/projects/odin_recipes/)
 - [Landing Page](https://m1ott0.github.io/the_odin_project/projects/landing_page/)
