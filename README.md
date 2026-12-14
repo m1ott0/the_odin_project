@@ -33,7 +33,7 @@
 | [**Odin Recipes**](projects/odin_recipes/) | A simple recipe website. | [View](https://m1ott0.github.io/the_odin_project/projects/odin_recipes/) |
 | [**Landing Page**](projects/landing_page/) | An astronomy-themed landing page. | [View](https://m1ott0.github.io/the_odin_project/projects/landing_page/) |
 | [**Rock Paper Scissors**](projects/rock-paper-scissors/) | An interactive JavaScript game. | [View](https://m1ott0.github.io/the_odin_project/projects/rock-paper-scissors/) |
-| [**Etch-a-Sketch**](projects/etch-a-sketch/) | An customizable interactive drawing grid. | [View](https://m1ott0.github.io/the_odin_project/projects/etch-a-sketch/) |
+| [**Etch a Sketch**](projects/etch-a-sketch/) | An customizable interactive drawing grid. | [View](https://m1ott0.github.io/the_odin_project/projects/etch-a-sketch/) |
 | [**Calculator**](projects/calculator/) | A functional and precise browser calculator. | [View](https://m1ott0.github.io/the_odin_project/projects/calculator/) |
 | [**Sing up Form**](projects/sing-up-form/) | A interactive and functional sing-up page designed by me. | [View](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/) |
 | [**Admin Dashboard**](projects/admin-dashboard/) | A animated and interactive purple themed admin dashboard. | [View](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/) |
