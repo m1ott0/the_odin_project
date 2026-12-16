@@ -1,0 +1,252 @@
+/* TODO: style the buttons, dialog and correct grid behavior */
+@font-face {
+  font-family: "Glacial";
+  src: url("./assets/fonts/glacial.otf") format("truetype");
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --main-color: #e3f2fd;
+  --accent-color: #90caf9;
+  --secondary-color: #2196f3;
+  --text-color: rgba(17, 20, 26, 0.897);
+}
+
+.dark-mode {
+  --main-color: rgba(17, 20, 26, 0.897);
+  --accent-color: #90caf9;
+  --secondary-color: #2196f3;
+  --text-color: #e3f2fd;
+}
+
+body {
+  font-family: Glacial, sans-serif;
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.container {
+  background-color: var(--main-color);
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: 1fr;
+  grid-template-rows: 10% 85% 5%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--accent-color);
+  box-shadow: 0 0 10px var(--accent-color);
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  font-size: 2.5em;
+  color: #e3f2fd;
+}
+
+#theme-switcher {
+  margin-right: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#theme-switcher:hover {
+  opacity: 0.7;
+}
+
+#theme-switcher img:last-child {
+  display: none;
+}
+
+.dark-mode #theme-switcher img:first-child {
+  display: none;
+}
+
+.dark-mode #theme-switcher img:last-child {
+  display: block;
+}
+
+.content {
+  padding: 50px 0px;
+}
+
+#library {
+  display: grid;
+  justify-self: center;
+  width: 80%;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  row-gap: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  height: 200px;
+  width: 350px;
+  border-left: 20px solid var(--accent-color);
+  border-radius: 20px;
+  box-shadow:
+    rgba(17, 17, 26, 0.06) 0px 4px 16px,
+    rgba(17, 17, 26, 0.06) 0px 8px 24px,
+    rgba(17, 17, 26, 0.06) 0px 16px 56px;
+  color: var(--text-color);
+  padding: 15px;
+  font-size: 1.2em;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.01);
+  box-shadow: rgba(17, 17, 26, 0.2) 0px 10px 50px;
+}
+
+.green-border {
+  border-color: #90f9af;
+}
+
+.yellow-border {
+  border-color: #f9e990;
+}
+
+.red-border {
+  border-color: #f99090;
+}
+
+.purple-border {
+  border-color: #bd90f9;
+}
+
+img[alt^="remove"] {
+  position: absolute;
+  right: 20px;
+  height: 16px;
+  width: 16px;
+  transition: 0.3s ease;
+}
+
+img[alt^="remove"]:hover {
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--accent-color);
+}
+
+dialog {
+  margin-left: auto;
+  height: 600px;
+  background-color: var(--main-color);
+  width: 400px;
+  position: relative;
+  margin-top: 200px;
+  margin-right: 100px;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+  &[open] {
+    border-color: var(--accent-color);
+    border-top-width: 50px;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+  }
+}
+
+#closeDialogBtn {
+  background-color: var(--main-color);
+  border: 0;
+  color: var(--accent-color);
+  position: absolute;
+  display: flex;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  top: 10px;
+  right: 10px;
+  height: 25px;
+  width: 25px;
+  font-weight: bold;
+  font-size: 1.1em;
+  &:hover {
+    opacity: 0.7;
+    cursor: pointer;
+  }
+}
+
+input {
+  padding: 12px;
+  border-radius: 15px;
+  border: 1px solid black;
+}
+
+label {
+  font-size: 1.2em;
+}
+
+form {
+  color: var(--text-color);
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+select {
+  border-radius: 10px;
+  accent-color: var(--accent-color);
+}
+
+#openBtn {
+  height: 70px;
+  width: 70px;
+  font-size: 2.5em;
+  border-radius: 20px;
+  border: 0px;
+  box-shadow: var(--accent-color) 0px 0px 8px;
+  background-color: var(--accent-color);
+  color: var(--main-color);
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  right: 30px;
+  bottom: 65px;
+  transition: 0.5s ease;
+}
+
+#openBtn:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  box-shadow: var(--accent-color) 0px 0px 15px;
+}
+
+.footer {
+  align-self: end;
+  height: 80%;
+  display: flex;
+  background-color: var(--accent-color);
+  color: #e3f2fd;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 8px var(--accent-color);
+  gap: 5px;
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link rel="icon" href="./assets/icons/snow-flake.svg" />
+    <title>The Glacial Arquive</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="header-title">
+          <img src="./assets/icons/snow-flake.svg" />
+          <div>The Glacial Arquive</div>
+        </div>
+        <div id="theme-switcher">
+          <img src="./assets/icons/moon-stars.svg" />
+          <img src="./assets/icons/brightness (1).svg" />
+        </div>
+      </div>
+      <div class="content">
+        <div id="library">
+          <div class="card">
+            <img src="./assets/icons/cross.svg" alt="remove book" />
+            <p>Title: The Hobbit</p>
+            <p>Author: J.R.R Tolkien</p>
+            <p>Pages: 208</p>
+            <button class="status-button"></button>
+          </div>
+        </div>
+        <dialog id="formDialog">
+          <button id="closeDialogBtn">
+            <img src="./assets/icons/cross.svg">
+          </button>
+          <form>
+            <label for="title">Title:</label>
+            <input type="text" id="form-title" required/>
+            <label>Author:</label>
+            <input type="text" id="form-author" required/>
+            <label>Pages:</label >
+            <input type="number" max="1200" id="form-number" required/>
+              <label for="form-marker">Choose the marker color:
+                <select id="form-marker">
+                  <option>blue(default)</option>
+                  <option>red</option>
+                  <option>green</option>
+                  <option>yellow</option>
+                  <option>purple</option>
+                </select>
+              </label>
+              <label for="form-status">Reading Status:
+                <select id="form-status">
+                  <option>Not Read</option>
+                  <option>Currently Reading</option>
+                  <option>Read</option>
+                </select>
+              </label>
+            <button id="closeFormBtn" type="submit">Submit</button>
+          </form>
+        </dialog>
+        <button id="openBtn">+</button>
+      </div>
+      <div class="footer">
+        <div class="credits">
+          © 2026
+          <a
+            href="https://github.com/m1ott0"
+            target="_blank"
+            title="View GitHub profile"
+            class="link"
+            >@m1otto</a
+          >
+          · Designed & developed ·
+        </div>
+        <div class="profile">
+          <a
+            href="https://github.com/m1ott0/the_odin_project/tree/main/projects/admin-dashboard"
+            target="_blank"
+            title="View Library source code on GitHub"
+            class="link"
+            ><img src="./assets/icons/github.svg"
+          /></a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
