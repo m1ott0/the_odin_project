@@ -17,7 +17,7 @@ Once the book is <em>added</em> you can click on it's card to <em>change</em> th
 
 ## ✨ Features
 
-- Dark and Light theme
+- Dark and Light color theme
 - Dynamic book management
 - Custom marker color
 - Custom reading status
@@ -33,7 +33,7 @@ Once the book is <em>added</em> you can click on it's card to <em>change</em> th
 - DOM manipulation
 - JavaScript Object Constructors
 - CSS animations
-- Dialog HTML tags
+- Dialog HTML tag
 
 ## 🚀 Getting Started
 
