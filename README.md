@@ -36,7 +36,7 @@
 | [**Calculator**](projects/calculator/) | A functional and precise browser calculator. | [View](https://m1ott0.github.io/the_odin_project/projects/calculator/) |
 | [**Sing up Form**](projects/sing-up-form/) | A interactive and functional sing-up page designed by me. | [View](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/) |
 | [**Admin Dashboard**](projects/admin-dashboard/) | A animated and interactive purple themed admin dashboard. | [View](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/) |
-| [**Library**](projects/library/) | ⏳ In progress ⏳ | [View](https://m1ott0.github.io/the_odin_project/projects/library/) |
+| [**Library**](projects/library/) | A interactive and functional Glacial themed library to store your best books. | [View](https://m1ott0.github.io/the_odin_project/projects/library/) |
 
 ## Repository Structure
 

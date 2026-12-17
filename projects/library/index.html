@@ -12,55 +12,83 @@
     <div class="container">
       <div class="header">
         <div class="header-title">
-          <img src="./assets/icons/snow-flake.svg" />
+          <img src="./assets/icons/snow-flake.svg" alt="snow flake" />
           <div>The Glacial Arquive</div>
         </div>
         <div id="theme-switcher">
-          <img src="./assets/icons/moon-stars.svg" />
-          <img src="./assets/icons/brightness (1).svg" />
+          <img
+            src="./assets/icons/moon-stars.svg"
+            title="Switch to light mode"
+            alt="moon icon"
+          />
+          <img
+            src="./assets/icons/brightness (1).svg"
+            title="Switch to dark mode"
+            alt="sun icon"
+          />
         </div>
       </div>
       <div class="content">
-        <div id="library">
-          <div class="card">
-            <img src="./assets/icons/cross.svg" alt="remove book" />
-            <p>Title: The Hobbit</p>
-            <p>Author: J.R.R Tolkien</p>
-            <p>Pages: 208</p>
-            <button class="status-button"></button>
-          </div>
-        </div>
+        <div id="library"></div>
         <dialog id="formDialog">
-          <button id="closeDialogBtn">
-            <img src="./assets/icons/cross.svg">
+          <button
+            id="closeDialogBtn"
+            title="Close formulary"
+            alt="close button"
+          >
+            <img src="./assets/icons/cross.svg" />
           </button>
           <form>
             <label for="title">Title:</label>
-            <input type="text" id="form-title" required/>
+            <input
+              type="text"
+              id="form-title"
+              maxlength="255"
+              required
+              placeholder="Enter book title"
+              autocomplete="off"
+            />
             <label>Author:</label>
-            <input type="text" id="form-author" required/>
-            <label>Pages:</label >
-            <input type="number" max="1200" id="form-number" required/>
-              <label for="form-marker">Choose the marker color:
-                <select id="form-marker">
-                  <option>blue(default)</option>
-                  <option>red</option>
-                  <option>green</option>
-                  <option>yellow</option>
-                  <option>purple</option>
-                </select>
-              </label>
-              <label for="form-status">Reading Status:
-                <select id="form-status">
-                  <option>Not Read</option>
-                  <option>Currently Reading</option>
-                  <option>Read</option>
-                </select>
-              </label>
-            <button id="closeFormBtn" type="submit">Submit</button>
+            <input
+              type="text"
+              id="form-author"
+              maxlength="255"
+              placeholder="Enter author's name"
+              autocomplete="off"
+              required
+            />
+            <label>Pages:</label>
+            <input
+              type="number"
+              max="10000"
+              id="form-number"
+              placeholder="Number of pages"
+              autocomplete="off"
+              required
+            />
+            <label for="form-description">Description(optional):</label>
+            <textarea rows="3" maxlength="200" id="form-description" autocomplete="off"></textarea>
+            <label>Choose the marker color:</label>
+            <select id="form-marker">
+              <option id="blue">blue(default)</option>
+              <option id="red">red</option>
+              <option id="yellow">yellow</option>
+              <option id="green">green</option>
+              <option id="purple">purple</option>
+              <option id="orange">orange</option>
+            </select>
+            <label>Reading Status:</label>
+            <select id="form-status">
+              <option>Unread</option>
+              <option>Reading</option>
+              <option selected>Read</option>
+            </select>
+            <button id="closeFormBtn" type="submit" alt="close button">
+              Add Book
+            </button>
           </form>
         </dialog>
-        <button id="openBtn">+</button>
+        <button id="openBtn" title="Add book">+</button>
       </div>
       <div class="footer">
         <div class="credits">
@@ -76,7 +104,7 @@
         </div>
         <div class="profile">
           <a
-            href="https://github.com/m1ott0/the_odin_project/tree/main/projects/admin-dashboard"
+            href="https://github.com/m1ott0/the_odin_project/tree/main/projects/library"
             target="_blank"
             title="View Library source code on GitHub"
             class="link"
