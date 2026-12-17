@@ -25,4 +25,5 @@ Each project has its own directory containing its source code and documentation.
 - [Etch a Sketch](https://m1ott0.github.io/the_odin_project/projects/etch-a-sketch/)
 - [Calculator](https://m1ott0.github.io/the_odin_project/projects/calculator/)
 - [Sign up Form](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/)
-- [Admin Dashboard](https://m1ott0.github.io/the_odin_project/projects/library/)
+- [Admin Dashboard](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/)
+- [Library](https://m1ott0.github.io/the_odin_project/projects/library/)
