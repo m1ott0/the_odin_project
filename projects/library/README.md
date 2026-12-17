@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/dd6d0ee5-b553-448a-88e0-87e3b28258fd
 
 ## 📖 About
 
-Once you were in <strong>The Glacial Library</strong> you can at <em>any</em> moment change the theme according to your preferences by clicking on the top right bottom.<br>
+Once you are in <strong>The Glacial Library</strong> you can at <em>any</em> moment change the theme according to your preferences by clicking on the top right bottom.<br>
 To <em>Add</em> a book, you have to click on the bottom right button and put down your desired book information, and if you want to, put a description, select a marker and a reading status to it according to <em>your</em> current one.<br>
 Once the book is <em>added</em> you can click on it's card to <em>change</em> the color of the markers according to your preferences, <em>additionally</em> you can change your current reading status by <em>clicking</em> on it, whatever if you finished reading, started or just haven't read yet.<br>
 
