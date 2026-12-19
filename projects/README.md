@@ -16,6 +16,7 @@ Each project has its own directory containing its source code and documentation.
 | [Sign up Form](./sing-up-form/) | Interactive sign-up page with custom styling. | HTML, CSS |
 | [Admin Dashboard](./admin-dashboard/) | Animated, interactive admin dashboard. | HTML, CSS |
 | [Library](./library/) | Interactive, functional and animated library. | HTML, CSS, JavaScript |
+| [Tic Tac Toe](./tic-tac-toe/) | ⏳ In Progress ⏳ | HTML, CSS, JavaScript |
 
 ## 🌐 Live Demos
 
@@ -27,3 +28,4 @@ Each project has its own directory containing its source code and documentation.
 - [Sign up Form](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/)
 - [Admin Dashboard](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/)
 - [Library](https://m1ott0.github.io/the_odin_project/projects/library/)
+- [Library](https://m1ott0.github.io/the_odin_project/projects/tic-tac-toe/)
