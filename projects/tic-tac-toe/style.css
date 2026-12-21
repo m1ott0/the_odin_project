@@ -1,0 +1,209 @@
+@import url("https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+@font-face {
+  font-family: "ScratchedFont";
+  src: url(./assets/fonts/scratch.ttf);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --main-color: #a2c4e2;
+  --text-color: #000000;
+  --secondary-color: #fafafa;
+}
+
+body {
+  font-family: "Cantarell", sans-serif;
+}
+
+.container {
+  display: grid;
+  min-height: 100vh;
+  grid-template: 10% 86% 4% / 1fr;
+  background-image: url(./assets/images/background.avif);
+}
+
+.header {
+  background-color: var(--main-color);
+  display: flex;
+  align-items: center;
+  font-size: 2.5em;
+  padding-left: 20px;
+  gap: 10px;
+  box-shadow: 0px 0px 12px black;
+}
+
+.scratch {
+  font-family: "ScratchedFont", sans-serif;
+  font-size: 1.3em;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  padding-bottom: 80px;
+  gap: 50px;
+  padding-top: 80px;
+}
+
+dialog {
+  display: flex;
+  background-color: var(--secondary-color);
+  width: 205px;
+  margin-top: 40px;
+  margin-left: auto;
+  margin-right: 250px;
+  padding: 15px;
+  border: 2px solid var(--main-color);
+  border-radius: 12px;
+  transition: 0.3s ease;
+  box-shadow: 0px 0px 12px black;
+}
+
+#closeDialogBtn {
+  position: absolute;
+  background-color: transparent;
+  border: 0;
+  width: fit-content;
+  height: fit-content;
+  right: 15px;
+  transition: 0.2s ease;
+  &:hover {
+    cursor: pointer;
+    opacity: 0.6;
+  }
+  &:active {
+    opacity: 1;
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: "ScratchedFont", sans-serif;
+  font-size: 1.5em;
+}
+
+label[for="player1-input"],
+label[for="player2-input"] {
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="radio"] {
+  accent-color: var(--main-color);
+}
+
+input[type="text"] {
+  border-radius: 8px;
+  border: 1px solid var(--main-color);
+  padding: 5px;
+  font-family: "Cantarell", sans-serif;
+  &:user-valid {
+    border-color: #89cc94;
+  }
+  &:user-invalid {
+    border-color: #cc8989;
+  }
+  &:focus {
+    outline: none;
+  }
+}
+
+#closeFormBtn {
+  background-color: var(--main-color);
+  padding: 5px;
+  border-radius: 8px;
+  border: 0;
+  transition: 0.3s ease;
+  font-weight: bold;
+  color: var(--secondary-color);
+  &:hover {
+    cursor: pointer;
+    background-color: #89adcc;
+
+    transform: scale(1.02);
+  }
+  &:active {
+    cursor: pointer;
+    background-color: #a2c4e2d2;
+  }
+}
+
+.buttons {
+  position: fixed;
+  display: flex;
+  gap: 15px;
+  right: 50px;
+  top: 140px;
+}
+
+.buttons > button {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  border: 0;
+  background-color: var(--main-color);
+  box-shadow: 0px 0px 10px black;
+  transition: 0.3s ease;
+  &:hover {
+    box-shadow: 0px 0px 12px black;
+    background-color: #b1d8fa;
+    transform: scale(1.05);
+    cursor: pointer;
+  }
+}
+
+.board {
+  height: 500px;
+  width: 500px;
+  background-image: url(./assets/images/board.png);
+  background-size: cover;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.score {
+  font-family: "ScratchedFont";
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  font-size: 3em;
+  align-items: center;
+  justify-items: center;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 5px;
+  gap: 7px;
+  background-color: var(--main-color);
+  box-shadow: 0px 0px 12px black;
+}
+
+.profile-link {
+  opacity: 0.7;
+  transition: 0.4s ease;
+  margin-top: 3px;
+  &:hover {
+    transform: scale(1.08) rotate(360deg);
+    opacity: 1;
+    cursor: pointer;
+  }
+}

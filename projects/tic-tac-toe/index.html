@@ -1,11 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-  
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link rel="icon" href="./assets/icons/paper-plane.svg" />
+    <title>Tic Tac Toe Scratch</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <img src="./assets/icons/paper-plane.svg" alt="paper plane logo" />
+        <div>Tic Tac Toe<span class="scratch"> Scratch</span></div>
+      </div>
+      <div class="main">
+        <dialog id="form-dialog">
+          <!-- add button to form dialog and edit in js -->
+          <button title="close" id="closeDialogBtn">
+            <img src="./assets/icons/cross.svg" alt="close button" />
+          </button>
+          <form>
+            <label for="player1-input"
+              >Player1's name
+              <input
+                id="player1-input"
+                type="text"
+                maxlength="12"
+                minlength="3"
+                placeholder="Enter a name"
+                required
+              />
+            </label>
+            <label
+              >Marker for Player1:
+              <div>
+                <input type="radio" name="marker" id="cross" />
+                <label>X</label>
+              </div>
+              <div>
+                <input type="radio" name="marker" id="circle" />
+                <label>O</label>
+              </div>
+            </label>
+            <label for="player2-input"
+              >Player2's name
+              <input
+                id="player2-input"
+                type="text"
+                maxlength="12"
+                minlength="3"
+                placeholder="Enter a name"
+                required
+              />
+            </label>
+            <button id="closeFormBtn">Apply</button>
+          </form>
+        </dialog>
+        <div class="buttons">
+          <button id="edit">
+            <img
+              src="./assets/icons/pencil.svg"
+              alt="pencil button"
+              title="change names and marker"
+            />
+          </button>
+          <button id="reset">
+            <img
+              src="./assets/icons/eraser.svg"
+              alt="eraser button"
+              title="reset game"
+            />
+          </button>
+          <button id="unmuted">
+            <img
+              src="./assets/icons/unmuted.svg"
+              alt="audio button"
+              title="mute audio"
+            />
+          </button>
+        </div>
+        <div>
+          <div class="board" alt="game board">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+        </div>
+        <div class="score">
+          <div id="player1-name">Player1 (X)</div>
+          <div id="tie-name">Tie</div>
+          <div id="player2-name">Player2 (O)</div>
+          <div id="player1-score">0</div>
+          <div id="tie-score">0</div>
+          <div id="player2-score">0</div>
+        </div>
+      </div>
+      <div class="footer">
+        <div class="copyright">Copyright © 2026 m1otto</div>
+        <a href="https://github.com/m1ott0" title="View GitHub profile"
+          ><img
+            src="./assets/icons/github.svg"
+            alt="github icon"
+            class="profile-link"
+        /></a>
+      </div>
+    </div>
+  </body>
 </html>
