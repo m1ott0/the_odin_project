@@ -1,4 +1,4 @@
-# Project Name
+# ✏️ Tic Tac Toe Scratch
 
 An Scratch themed Tic Tac Toe game that can customize player names, change the round turn dynamically, <em>immerse</em> the player through pen/eraser sound effects and <em>much</em> more.
 <br>
