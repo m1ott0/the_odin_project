@@ -9,7 +9,7 @@ The main purpose behind this project was to write as many non-global variable as
 
 **Live Demo:** [View Project](https://m1ott0.github.io/the_odin_project/projects/tic-tac-toe/)
 
-https://github.com/user-attachments/assets/3081fc40-51ab-4122-93c9-eac7bc602311
+https://github.com/user-attachments/assets/b2ea3163-cf35-4177-b147-5bad1a18ef2a
 
 ## 📖 About
 
