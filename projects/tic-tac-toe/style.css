@@ -296,6 +296,10 @@ input[type="text"] {
   box-shadow: 0px 0px 12px black;
 }
 
+.copyright {
+  opacity: 0.8;
+}
+
 .profile-link {
   opacity: 0.7;
   transition: 0.4s ease;
