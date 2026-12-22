@@ -1,10 +1,4 @@
-// 1. Imports
-
-// 2. Constants
-
-// 3. Variables / State
-
-// 4. DOM selections
+// DOM selections
 
 const soundBtn = document.getElementById("sound");
 const roundResultDiv = document.querySelector(".round-result");
@@ -21,7 +15,7 @@ const tieScore = document.getElementById("tie-score");
 const player2Score = document.getElementById("player2-score");
 const boardOptions = document.querySelectorAll(".plays");
 
-// 5. Helper functions
+// Helper functions
 
 const ultimateScoreChecker = () => {
   let player1CurrentScore = player1Score.textContent;
@@ -90,7 +84,7 @@ const automaticReset = (arr) => {
   }
 };
 
-// 6. Main functions
+// Main functions
 
 const editPlayerInfo = (() => {
   let player1Marker = "X";
@@ -213,7 +207,7 @@ const gameFlow = (() => {
   };
 })();
 
-// 7. Events
+// Events
 
 document.getElementById("edit").addEventListener("click", () => {
   formDialog.showModal()
@@ -266,5 +260,3 @@ document.getElementById("changeBtn").addEventListener("click", () => {
   penClickAudio()
   gameFlow.changeTurn()
 })
-
-// 8. Initialization
