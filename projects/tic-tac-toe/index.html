@@ -16,11 +16,10 @@
       </div>
       <div class="main">
         <dialog id="form-dialog">
-          <!-- add button to form dialog and edit in js -->
-          <button title="close" id="closeDialogBtn">
+          <button id="closeDialogBtn">
             <img src="./assets/icons/cross.svg" alt="close button" />
           </button>
-          <form>
+          <form autocomplete="off">
             <label for="player1-input"
               >Player1's name
               <input
@@ -35,11 +34,17 @@
             <label
               >Marker for Player1:
               <div>
-                <input type="radio" name="marker" id="cross" />
+                <input
+                  type="radio"
+                  name="marker"
+                  id="cross"
+                  value="cross"
+                  checked
+                />
                 <label>X</label>
               </div>
               <div>
-                <input type="radio" name="marker" id="circle" />
+                <input type="radio" name="marker" id="circle" value="circle" />
                 <label>O</label>
               </div>
             </label>
@@ -72,34 +77,40 @@
               title="reset game"
             />
           </button>
-          <button id="unmuted">
+          <button id="sound">
             <img
               src="./assets/icons/unmuted.svg"
               alt="audio button"
               title="mute audio"
+              id="unmuted"
             />
           </button>
         </div>
         <div>
           <div class="board" alt="game board">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
+            <div class="plays" id="1"></div>
+            <div class="plays" id="2"></div>
+            <div class="plays" id="3"></div>
+            <div class="plays" id="4"></div>
+            <div class="plays" id="5"></div>
+            <div class="plays" id="6"></div>
+            <div class="plays" id="7"></div>
+            <div class="plays" id="8"></div>
+            <div class="plays" id="9"></div>
           </div>
         </div>
         <div class="score">
-          <div id="player1-name">Player1 (X)</div>
+          <div class="round-result">Player1 (X) turn</div>
+          <div id="player1-name" class="playerTurn">Player1 (X)</div>
           <div id="tie-name">Tie</div>
           <div id="player2-name">Player2 (O)</div>
           <div id="player1-score">0</div>
           <div id="tie-score">0</div>
           <div id="player2-score">0</div>
+          <button id="changeBtn" >
+            <img src="./assets/icons/change.svg" title="change turn" alt="refresh icon"/>
+          </button>
+          
         </div>
       </div>
       <div class="footer">

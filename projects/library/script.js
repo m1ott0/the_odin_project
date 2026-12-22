@@ -20,7 +20,7 @@ const dialog = document.getElementById("formDialog");
 const removeBtn = document.getElementById("remove-button");
 
 document.getElementById("openBtn").addEventListener("click", () => {
-  dialog.showModal();
+  dialog.show();
 });
 document.getElementById("closeDialogBtn").addEventListener("click", () => {
   form.reset();

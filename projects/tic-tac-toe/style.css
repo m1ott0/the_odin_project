@@ -24,13 +24,13 @@
 
 body {
   font-family: "Cantarell", sans-serif;
+  background-image: url(./assets/images/background.png);
 }
 
 .container {
   display: grid;
   min-height: 100vh;
   grid-template: 10% 86% 4% / 1fr;
-  background-image: url(./assets/images/background.avif);
 }
 
 .header {
@@ -52,23 +52,62 @@ body {
   display: grid;
   grid-template-columns: 1fr;
   justify-items: center;
-  padding-bottom: 80px;
-  gap: 50px;
-  padding-top: 80px;
+  padding-bottom: 10px;
+  gap: 40px;
+  padding-top: 60px;
 }
 
-dialog {
-  display: flex;
+.round-result {
+  position: absolute;
+  bottom: 230px;
+  font-family: "ScratchedFont", sans-serif;
+  top: -55px;
+  font-size: 0.9em;
+}
+
+.victory {
+  font-size: 1em;
+}
+
+#form-dialog {
   background-color: var(--secondary-color);
-  width: 205px;
-  margin-top: 40px;
-  margin-left: auto;
-  margin-right: 250px;
+  position: fixed;
+  top: 220px;
+  left: auto;
+  right: 250px;
   padding: 15px;
   border: 2px solid var(--main-color);
+  outline: none;
   border-radius: 12px;
-  transition: 0.3s ease;
-  box-shadow: 0px 0px 12px black;
+  opacity: 0;
+  transition:
+    overlay 0.3s ease-in-out allow-discrete,
+    display 0.3s ease-in-out allow-discrete,
+    opacity 0.3s ease-in-out;
+  &[open] {
+    opacity: 1;
+    box-shadow: 0 0 10px var(--text-color);
+    @starting-style {
+      &:open {
+        opacity: 0;
+      }
+    }
+  }
+  &::backdrop {
+    background-color: transparent;
+    transition:
+      overlay 0.3s ease-in-out allow-discrete,
+      display 0.3s ease-in-out allow-discrete,
+      background-color 0.3s ease-in-out;
+  }
+  &:open::backdrop {
+    background-color: #07070762;
+    @starting-style {
+      &:open::backdrop {
+        background-color: transparent;
+      }
+    }
+  }
 }
 
 #closeDialogBtn {
@@ -104,7 +143,24 @@ label[for="player2-input"] {
 }
 
 input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  border: 2px solid black;
+  border-radius: 50%;
   accent-color: var(--main-color);
+  appearance: none;
+  transition: 0.2s ease;
+  &:hover {
+    cursor: pointer;
+    opacity: 0.7;
+    transform: scale(1.08);
+  }
+  &:checked {
+    background-color: var(--main-color);
+    opacity: 1;
+    transform: scale(1);
+    padding: 2px;
+  }
 }
 
 input[type="text"] {
@@ -112,6 +168,10 @@ input[type="text"] {
   border: 1px solid var(--main-color);
   padding: 5px;
   font-family: "Cantarell", sans-serif;
+  transition: 0.2s ease;
+  &:hover {
+    opacity: 0.7;
+  }
   &:user-valid {
     border-color: #89cc94;
   }
@@ -119,6 +179,7 @@ input[type="text"] {
     border-color: #cc8989;
   }
   &:focus {
+    opacity: 1;
     outline: none;
   }
 }
@@ -134,7 +195,6 @@ input[type="text"] {
   &:hover {
     cursor: pointer;
     background-color: #89adcc;
-
     transform: scale(1.02);
   }
   &:active {
@@ -157,11 +217,11 @@ input[type="text"] {
   border-radius: 50%;
   border: 0;
   background-color: var(--main-color);
-  box-shadow: 0px 0px 10px black;
+  box-shadow: 0px 0px 8px black;
   transition: 0.3s ease;
   &:hover {
     box-shadow: 0px 0px 12px black;
-    background-color: #b1d8fa;
+    background-color: #a9d1f5;
     transform: scale(1.05);
     cursor: pointer;
   }
@@ -172,12 +232,32 @@ input[type="text"] {
   width: 500px;
   background-image: url(./assets/images/board.png);
   background-size: cover;
+  align-items: center;
+  justify-items: center;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
 
+.plays {
+  width: 75%;
+  height: 75%;
+}
+
+.circle {
+  background-image: url(./assets/images/o.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.cross {
+  background-image: url(./assets/images/x.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
 .score {
   font-family: "ScratchedFont";
+  position: relative;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   font-size: 3em;
@@ -185,6 +265,25 @@ input[type="text"] {
   justify-items: center;
   padding: 10px;
   border-radius: 12px;
+}
+
+#changeBtn {
+  position: absolute;
+  background-color: transparent;
+  border: 0;
+  right: -70px;
+  transition: 0.2s ease;
+  &:hover {
+    cursor: pointer;
+    opacity: 0.6;
+  }
+  &:active {
+    opacity: 1;
+  }
+}
+
+.playerTurn {
+  color: #89cc94;
 }
 
 .footer {

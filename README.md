@@ -37,7 +37,7 @@
 | [**Sing up Form**](projects/sing-up-form/) | A interactive and functional sing-up page designed by me. | [View](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/) |
 | [**Admin Dashboard**](projects/admin-dashboard/) | A animated and interactive purple themed admin dashboard. | [View](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/) |
 | [**Library**](projects/library/) | A interactive and functional Glacial themed library to store your best books. | [View](https://m1ott0.github.io/the_odin_project/projects/library/) |
-| [**Tic Tac Toe**](projects/tic-tac-toe/) | ⏳ In Progress ⏳ | [View](https://m1ott0.github.io/the_odin_project/projects/tic-tac-toe/) |
+| [**Tic Tac Toe**](projects/tic-tac-toe/) | A Immersive, interactive and addicting Scratch themed tic tac toe browser game. | [View](https://m1ott0.github.io/the_odin_project/projects/tic-tac-toe/) |
 
 ## Repository Structure
 
@@ -54,7 +54,8 @@ the_odin_project/
     ├── calculator/
     ├── sing-up-form/
     ├── admin-dashboard/
-    └── library/
+    ├── library/
+    └── tic-tac-toe/
 ```
 
 ---
