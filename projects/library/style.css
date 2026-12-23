@@ -1,4 +1,3 @@
-/* TODO: animate and style the form and dialog*/
 @font-face {
   font-family: "Glacial";
   src: url("./assets/fonts/glacial.otf") format("truetype");
@@ -212,9 +211,9 @@ dialog {
   height: 600px;
   background-color: var(--main-color);
   width: 400px;
-  position: relative;
-  margin-top: 200px;
-  margin-right: 100px;
+  position: fixed;
+  top: 200px;
+  right: 100px;
   padding: 15px;
   border-radius: 10px;
   opacity: 0;

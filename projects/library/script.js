@@ -110,14 +110,9 @@ function createCard() {
   currentStatus = bookStatus.value;
   currentMarker = bookMarker.value;
   currentDescription = bookDescription.value;
-  addBookToLibrary(
-    currentTitle,
-    currentAuthor,
-    currentPages,
-    currentStatus,
-    currentMarker,
-    currentDescription,
-  );
+  const book = new Book(currentTitle, currentAuthor, currentPages, currentStatus, currentMarker, currentDescription);
+  currentId = book.id;
+  arrLibrary.push(book);
   const container = document.createElement("div");
   const img = document.createElement("img");
   const title = document.createElement("p");
@@ -152,19 +147,16 @@ function createCard() {
   library.append(container);
   removeGreetings();
 }
-function Book(title, author, pages, status, marker, description) {
-  this.title = title;
-  this.author = author;
-  this.pages = pages;
-  this.status = status;
-  this.marker = marker;
-  this.description = description;
-  this.id = crypto.randomUUID();
-}
-function addBookToLibrary(title, author, pages, status, marker, description) {
-  const book = new Book(title, author, pages, status, marker, description);
-  currentId = book.id;
-  arrLibrary.push(book);
+class Book {
+  constructor(title, author, pages, status, marker, description) {
+    this.title = title;
+    this.author = author;
+    this.pages = pages;
+    this.status = status;
+    this.marker = marker;
+    this.description = description;
+    this.id = crypto.randomUUID();
+  }
 }
 
 if (library.firstElementChild === null) {
