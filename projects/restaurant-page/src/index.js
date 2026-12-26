@@ -12,10 +12,10 @@ import { menuPage } from "./scripts/menu.js"
 
 
 // 4. DOM selections
-
-const homeBtn = document.getElementById("home-button")
+const container = document.querySelector(".container")
+const homeBtn = document.getElementById("home")
 const homeImg = document.getElementById("brand-logo")
-const menuBtn = document.getElementById("menu-button")
+const menuBtn = document.getElementById("menu")
 const menuOrderBtn = document.getElementById("order-button")
 
 // 5. Helper functions
@@ -27,10 +27,14 @@ const menuOrderBtn = document.getElementById("order-button")
 
 
 // 7. Event listeners
-
 homeBtn.addEventListener("click", homePage)
 homeImg.addEventListener("click", homePage)
 menuBtn.addEventListener("click", menuPage)
 menuOrderBtn.addEventListener("click", menuPage)
+container.addEventListener("click", (event) => {
+  if (event.target.matches("#menu-button")) {
+    menuPage()
+  }
+});
 
 // 8. Initialization

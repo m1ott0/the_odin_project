@@ -4,9 +4,9 @@ import acaiImage from "../assets/images/sublime-açaí.png";
 // Homepage creation Function
 function homePage() {
 // DOM Selections
-  const homeTitle = document.getElementById("home-button")
-  const menuTitle = document.getElementById("menu-button")
-  const aboutTitle = document.getElementById("about-button")
+  const homeTitle = document.getElementById("home")
+  const menuTitle = document.getElementById("menu")
+  const aboutTitle = document.getElementById("about")
   const oldContentDiv = document.getElementById("content");
   const newContentDiv = document.createElement("div");
   const leftSideDiv = document.createElement("div");
@@ -58,7 +58,7 @@ function homePage() {
     leftDescSpan,
     ", a comfortable and relaxing place to have unforgettable experiences.",
   );
-  leftButton.setAttribute("id", "home-button");
+  leftButton.setAttribute("id", "menu-button");
   leftButton.classList.add("catchy-button");
   leftButton.textContent = "MENU";
   leftReviewDiv.classList.add("home-review");

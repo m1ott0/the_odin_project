@@ -239,3 +239,49 @@ nav {
 
 /* *Menu Module */
 
+.menu-content {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    gap: 10px;
+    width: 60%;
+}
+
+.section1-title,
+.section2-title,
+.section3-title {
+    color: var(--secondary-color);
+    font-family: "Bagel", sans-serif;
+    text-shadow: 2px 2px 8px rgba(149, 157, 165, 0.425);
+    font-size: 2.5em;
+}
+
+hr {
+    border: 2px solid var(--secondary-color);
+    border-radius: 5px;
+}
+
+.section1-cards,
+.section2-cards,
+.section3-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card {
+display: flex;
+justify-content: space-between;
+}
+
+.card-name {
+    color: var(--text-color);
+    text-shadow: 2px 2px 12px rgba(149, 157, 165, 0.425);
+    font-size: 1.1em;
+}
+
+.card-price {
+    color: var(--text-color);
+    font-size: 1.3em;
+    font-family: "Poppins-Semi";
+}
