@@ -1,0 +1,241 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('./assets/fonts/Poppins-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Poppins-Semi';
+    src: url('./assets/fonts/Poppins-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Bagel';
+    src: url('./assets/fonts/BagelFatOne-Regular.ttf') format('truetype');
+}
+
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: inherit;
+}
+
+:root {
+    --main-color: #4b116f;
+    --accent-color: #5fd15a;
+    --secondary-color: rgb(86, 166, 82);
+    --third-color: #2F942A;
+    --text-color: #ffffff;
+    --text-color2: #000000;
+}
+
+body {
+    background-color: var(--main-color);
+}
+
+.container {
+    display: grid;
+    font-family: "Poppins";
+    grid-template: 15% 85% / 1fr;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    padding-top: 50px;
+}
+
+nav {
+    gap: 400px;
+    display: flex;
+    position: fixed;
+    top: 30px;
+    justify-content: space-evenly;
+    background: #d5f0d5;
+    width: 95%;
+    background: linear-gradient(263deg,rgba(213, 240, 213, 1) 0%, rgba(248, 242, 239, 1) 95%);
+    border-radius: 50px;
+    box-shadow: rgba(149, 157, 165, 0.411) 0px 8px 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+#brand-logo {
+    background-color: transparent;
+    border: 0;
+    transition: 0.3s ease;
+    &:hover {
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+}
+
+#brand-name {
+    font-family: 'Bagel';
+    letter-spacing: 0.1rem;
+    color: var(--secondary-color);
+    font-weight: 200;
+    font-size: 2em;
+}
+
+.buttons {
+    display: flex;
+    gap: 100px;
+}
+
+.navButton {
+    background-color: transparent;
+    border: 0;
+    font-size: 1.05em;
+    transition: 0.3s ease;
+    text-shadow: 2px 2px 8px rgba(149, 157, 165, 0.87);
+    &:hover {
+        opacity: 0.7;
+        cursor: pointer;
+    }
+}
+
+.current {
+    font-family: "Poppins-Semi";
+}
+
+.action-nav {
+    display: flex;
+    position: relative;
+    gap: 15px;
+    align-self: center;
+}
+
+.action-nav > img {
+    transition: 0.3s ease;
+    &:hover {
+        transform: scale(1.05);
+        cursor: pointer;
+        opacity: 0.7;
+    }
+}
+
+.action-nav > .indicator {
+    position: absolute;
+    height: 9px;
+    width: 9px;
+    background-color: var(--accent-color);
+    border-radius: 50%;
+    top: 9px;
+    left: 14px;
+    transition: 0.3s ease;
+    &:hover {
+        transform: scale(1.1);
+        cursor: pointer;
+    }
+}
+
+#order-button {
+    font-size: 1em;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    height: fit-content;
+    align-self: center;
+    padding: 10px;
+    width: 180px;
+    box-shadow: rgba(149, 157, 165, 0.500) 0px 8px 24px;
+    border: 0;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    &:hover {
+        opacity: 0.8;
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+}
+
+/* *Home module */
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.home-left {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.sublime-slogan {
+    text-shadow: 2px 2px 12px rgba(149, 157, 165, 0.425);
+    font-family: "Bagel";
+    gap: 40px;
+    display: flex;
+    line-height: 0.6;
+    justify-content: start;
+    width: 100%;
+    color: var(--text-color);
+    font-size: 8em;
+    margin-bottom: 10px;
+}
+
+.sublime-description {
+    color: var(--text-color);
+    width: 500px;
+    font: inherit;
+    font-size: 1.2em;
+}
+
+.catchy-button {
+    display: flex;
+    justify-content: center;
+    font-size: 1em;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    height: fit-content;
+    width: 25%;
+    align-self: start;
+    padding: 10px;
+    box-shadow: rgba(149, 157, 165, 0.500) 0px 8px 24px;
+    border: 0;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    &:hover {
+        opacity: 0.8;
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+}
+
+#home-img {
+    width: 800px;
+    height: 800px;
+}
+
+.home-review {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    gap: 20px;
+}
+
+.stars {
+    width: 120px;
+    height: 20px;
+}
+
+.review-description {
+    color: var(--text-color);
+    display: flex;
+    gap: 20px;
+}
+
+/* *Menu Module */
+
